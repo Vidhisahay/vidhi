@@ -33,8 +33,6 @@ Started with **pixels, colors & wireframes**, now I’m diving into **data pipel
 - **Healthcare Analytics** – Making pharma data understandable & insightful 
 - **Design Portfolio** – UI/UX magic meets real-world usability  
 
-*(Check my [repos](https://github.com/vidhi-sahay) for all the goodies!)*  
-
 
 ## Let’s Connect 💌 
 
